@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Gaurav &#12513;'s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 1, Total Commits  : 6789, Total PRs: 489, Total Issues: 499, Contributed to (last year): 62</desc>
+        <desc id="descId">Total Stars Earned: 1, Total Commits  : 6810, Total PRs: 489, Total Issues: 499, Contributed to (last year): 62</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 96.25912921095372;
+        stroke-dashoffset: 96.25365547626161;
       }
     }
   
